@@ -1,0 +1,10 @@
+# Security
+.env
+kafka_certs/
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
